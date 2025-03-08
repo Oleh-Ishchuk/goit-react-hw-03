@@ -1,0 +1,48 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.name {
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.phone {
+  color: #888;
+  font-size: 0.9em;
+}
+
+.deleteButton {
+  padding: 6px 12px;
+  background-color: #ff4d4d;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.deleteButton:hover {
+  background-color: #e60000;
+  transform: scale(1.05);
+}
+
+.icon {
+  margin-right: 8px;
+  vertical-align: middle;
+}
